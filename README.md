@@ -1,7 +1,9 @@
 # Spare
-![Bygg og deploy](https://github.com/navikt/helse-spare/actions/workflows/main.yml/badge.svg)
+![Bygg og deploy](https://github.com/navikt/sp-spare/actions/workflows/main.yml/badge.svg)
 
 Sparer på utvalgte meldinger fra rapiden ved å lagre dem i en database.
+
+Imaget heter `sp-spare` som repoet, men Nais-applikasjonen heter av historiske grunner `spare` og ikke `sp-spare`.
 
 ## Hva appen gjør
 
